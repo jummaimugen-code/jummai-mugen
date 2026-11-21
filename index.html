@@ -580,6 +580,12 @@
   }
   html[lang="zh-Hant"] .hk-note{ display:block; }
 
+  .media-links{ background:#f6f0e3; border-bottom:1px solid #ded1b3; }
+  .media-links .wrap{ display:flex; flex-wrap:wrap; align-items:center; gap:4px 14px; padding-top:10px; padding-bottom:10px; }
+  .media-links h2{ margin:0; color:var(--navy); font-size:15px; }
+  .media-links a{ display:inline-flex; align-items:center; min-height:44px; padding:0 6px; color:var(--navy); font-size:14px; font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+  @media (max-width:420px){ .media-links h2{ flex-basis:100%; } }
+
   /* ---------- フッター ---------- */
   footer{
     background:#070d1f;
@@ -945,6 +951,15 @@
   </div>
 </header>
 
+<nav class="media-links" aria-labelledby="media-links-title">
+  <div class="wrap">
+    <h2 id="media-links-title" data-i18n="mediaLinksTitle">公式メディア</h2>
+    <a href="https://www.youtube.com/@karutemo_ch/videos" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/jummai.mugen/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://note.com/takizawa_nobuo" target="_blank" rel="noopener">note</a>
+  </div>
+</nav>
+
 <section id="set-menu" class="wrap" style="padding-top:56px;padding-bottom:56px">
   <h2 class="sec-title" style="color:var(--navy)">2本・4本から選ぶ飲み比べ</h2>
   <p style="font-size:18px;line-height:1.8">まずは2本、じっくり楽しむなら4本。セットごとに、組み合わせ・送料をご確認ください。</p>
@@ -1278,6 +1293,7 @@
       brand: 'ロイヤルブレンド6',
       heroCopy: '淡麗辛口に、<br><span class="accent">飽きた大人へ。</span>',
       headerLine: '公式LINE',
+      mediaLinksTitle: '公式メディア',
       heroSub: '単一の酒蔵の限界を超えた、6種の純米酒のアッサンブラージュ。<br>芳醇濃香、至高の食中酒「ロイヤルブレンド6(ロブ6)」誕生。<br>2026年7月、ジャパンエキスポ・パリ（フランス）に出品。',
       exhibitionSeries: 'ロブ6＋ワン・ロブ6 PⅡも、今後の出品対象シリーズです。',
       couponSlash: '＼ 飲み比べ4本セット・先着10名様 ／',
@@ -1384,6 +1400,7 @@
       brand: 'Royal Blend 6',
       heroCopy: 'Beyond light and dry —<br><span class="accent">sake for the discerning adult.</span>',
       headerLine: 'Official LINE',
+      mediaLinksTitle: 'Official media',
       heroSub: 'An assemblage of six junmai sake that goes beyond the limits of any single brewery.<br>Rich and aromatic, Royal Blend 6 (ROB6) is the consummate sake for the table.<br>Presented at Japan Expo in Paris, France, in July 2026.',
       exhibitionSeries: 'ROB6 + ONE and ROB6 PⅡ are also intended for future exhibitions.',
       couponSlash: '— Four-bottle tasting set, first 10 customers —',
@@ -1490,6 +1507,7 @@
       brand: 'Royal Blend 6',
       heroCopy: '淡麗辛口，已經喝膩？<br><span class="accent">獻給懂酒的大人。</span>',
       headerLine: '官方LINE',
+      mediaLinksTitle: '官方媒體',
       heroSub: '突破單一酒藏極限的6種純米酒調和(Assemblage)。<br>芳醇濃香、至高佐餐酒「Royal Blend 6(ROB6)」誕生。<br>2026年7月於法國巴黎Japan Expo展出。',
       exhibitionSeries: 'ROB6＋ONE與ROB6 PⅡ亦為未來參展的系列產品。',
       couponSlash: '＼ 四瓶品飲套組・限前10名 ／',
