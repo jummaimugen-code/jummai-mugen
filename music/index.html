@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>音楽を聴く｜じゅんまいムゲン</title>
+<style>
+:root { color-scheme: light; --ink: #242a38; --navy: #12224a; --paper: #f7f4ee; --line: #e3ddd1; --gold: #dcc08a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 system-ui, "Hiragino Sans", Meiryo, sans-serif; }
+main { max-width: 760px; margin: auto; padding: 24px clamp(14px, 4vw, 38px) 48px; }
+h1 { margin: 0 0 16px; color: var(--navy); font-size: clamp(26px, 5.5vw, 36px); line-height: 1.4; }
+h2 { margin: 0; color: var(--navy); font-size: 22px; }
+p { margin: 0; }
+.brand { margin-bottom: 7px; color: #4a5266; font-size: 14px; }
+.choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.choices a { display: flex; flex-direction: column; justify-content: center; min-height: 76px; padding: 12px 16px; text-decoration: none; border: 1px solid var(--navy); border-radius: 9px; }
+.choices strong { font-size: 18px; }
+.choices small { font-size: 14px; }
+.video { color: white; background: var(--navy); }
+.catalog { color: var(--navy); background: white; }
+.choices a:hover, .choices a:focus-visible { box-shadow: 0 0 0 3px var(--gold); }
+a:focus-visible, input:focus-visible { outline: 3px solid #9a6116; outline-offset: 2px; }
+section { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--line); scroll-margin-top: 12px; }
+.tools { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; align-items: center; margin: 13px 0; }
+.tools[hidden] { display: none; }
+.tools label { grid-column: 1 / -1; }
+.tools input { width: 100%; padding: 9px 11px; min-height: 44px; border: 1px solid #8c8b82; border-radius: 6px; background: white; color: var(--ink); font: inherit; }
+ol { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); background: white; }
+li { display: grid; grid-template-columns: 3ch minmax(0, 1fr); align-items: baseline; gap: 10px; padding: 0 10px; border-bottom: 1px solid var(--line); }
+li[hidden] { display: none; }
+li a { display: block; padding: 10px 0; min-height: 45px; color: var(--navy); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.number { color: #4a5266; text-align: right; font-variant-numeric: tabular-nums; }
+.back { color: var(--navy); display: inline-flex; padding: 8px 0; min-height: 44px; }
+@media (max-width: 460px) { .choices { grid-template-columns: 1fr; } .choices a { min-height: 61px; } }
+</style>
+</head>
+<body>
+<main id="top">
+  <p class="brand">じゅんまいムゲン</p>
+  <h1>音楽を聴く</h1>
+  <nav class="choices" aria-label="音楽の聴き方">
+    <a class="video" href="https://www.youtube.com/channel/UCayXVZoUdsaUzYxbGIPlwQQ/videos"><strong>YouTubeで聴く</strong><small>カルテモチャンネルの動画</small></a>
+    <a class="catalog" href="#catalog"><strong>200曲の一覧を見る</strong><small>Sunoの公開音源</small></a>
+  </nav>
+  <section id="catalog" aria-labelledby="catalog-heading">
+    <h2 id="catalog-heading">Sunoの公開音源 200曲</h2>
+    <p>曲名を押すと、Sunoの曲ページが開きます。</p>
+    <div id="search-tools" class="tools" hidden>
+      <label for="song-search">曲名で探す</label>
+      <input type="search" id="song-search" autocomplete="off">
+      <small id="matches" aria-live="polite">200曲</small>
+    </div>
+    <ol>
+    <li><span class="number">1</span><a href="https://suno.com/song/d11fcfe0-d110-46ef-be7e-21c5aca3cfa1">『時計仕掛けの神話 〜聖杯の目覚める街角〜』</a></li>
+    <li><span class="number">2</span><a href="https://suno.com/song/7a489f78-fe5d-48cb-84e1-6573ad01583e">『展覧会の狂詩曲 〜大門の祝祭の閃光〜』</a></li>
+    <li><span class="number">3</span><a href="https://suno.com/song/8d3bf6dd-579d-49a2-8904-dca497d3aa20">第3曲（3/9）：ドビュッシー×エリック・フリードランダー × アップテンポ  タイトル：Chasing the Mirage/蜃気楼の追撃</a></li>
+    <li><span class="number">4</span><a href="https://suno.com/song/d1be23f5-05ac-40ae-aec9-a161e23c38c6">大聖堂の夜明けと目覚める脈動</a></li>
+    <li><span class="number">5</span><a href="https://suno.com/song/f78dc154-78ef-4616-853d-6fc7c109ddb1">真夜中の五重奏 — Midnight Quintet</a></li>
+    <li><span class="number">6</span><a href="https://suno.com/song/22659a07-c104-4650-b3c8-6a35c0265a79">第9曲（9/9）：ドビュッシー×エリック・フリードランダー × スローテンポ  タイトル：Submerged Indigo/最後の大いなる引き潮</a></li>
+    <li><span class="number">7</span><a href="https://suno.com/song/074471d5-8965-4568-9e3a-1bf6c928cf49">曲5：ベラ・バルトーク×ピーター・エヴァンス（Tp）× 44名オーケストラ  タイトル:『点描の夜曲（ナイト・ミュージック）』</a></li>
+    <li><span class="number">8</span><a href="https://suno.com/song/0b7ae0f3-be41-496c-bce5-7e27295d88c5">タイトル：『時を刻む道化師 〜愛の喜びの閃光〜』60BPM・3D立体音響版</a></li>
+    <li><span class="number">9</span><a href="https://suno.com/song/5ae24823-624e-4605-bc2e-e0ca5767a23b">黄昏の道しるべ Style主演ロン・カーター系ベースとシューベルト系クラリネット</a></li>
+    <li><span class="number">10</span><a href="https://suno.com/song/b7ed711c-ed36-4fce-b7c6-342659b63b63">白夜の湖畔と神話のヴァイオリン</a></li>
+    <li><span class="number">11</span><a href="https://suno.com/song/c76cb51b-e97d-4cc2-89a7-cca5f9605edf">2 エリック・サティ「ジムノペディ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演  Cello in the Mist — 霧の中のチェロ</a></li>
+    <li><span class="number">12</span><a href="https://suno.com/song/527ee2ca-538e-4f1e-b7ee-1dcdac6c1011">No.14：『時のアトリエ 〜ロン・カーター × チャイコフスキー〜』</a></li>
+    <li><span class="number">13</span><a href="https://suno.com/song/3a010c3e-769e-4863-9e0f-d29451486a5a">No.11：『月光の舟歌 〜ロン・カーター × ベートーヴェン〜』</a></li>
+    <li><span class="number">14</span><a href="https://suno.com/song/d2fc3fd5-eb35-4513-88af-acf39bd20ff1">第3曲：グランドピアノ（単音・低音〜中音域）  演奏コラボレーション： ノア・ベンディックス＝バルグリー（ベルリン・フィル） × ディディエ・ロックウッド  タイトル：時を超える真夜中の瞑想</a></li>
+    <li><span class="number">15</span><a href="https://suno.com/song/e40e3cd7-c6b2-49b1-8e1f-d75694abd68f">第4曲：アルトサックス（中音域・中間から登場）  演奏コラボレーション： フランク・ホアン（ニューヨーク・フィル） × ディディエ・ロックウッド  タイトル：真夜中の風の目覚め</a></li>
+    <li><span class="number">16</span><a href="https://suno.com/song/cf5a4181-de13-41fc-b084-8ee4a881f282">No.4：『妖精の舞踏 ～ 木漏れ日のステップ ～』  主演演奏者：チック・コリア（グランドピアノ）  サブ演奏者（共演）：フェリックス・メンデルスゾーン風クラシカルピアノ、クラシックオーケストラ</a></li>
+    <li><span class="number">17</span><a href="https://suno.com/song/0745beb0-4aa6-44c8-a5d5-8b32b74b57c2">1. シューマン風とテオ・アン  風：  タイトル:  クライスレリアーナの疾走 〜 夢想家の飛翔</a></li>
+    <li><span class="number">18</span><a href="https://suno.com/song/a097c831-d71d-4030-a74b-172a6d996440">アントニオ・カルロス・ジョビン × ボサノバ   タイトル　潮流のシンフォニア</a></li>
+    <li><span class="number">19</span><a href="https://suno.com/song/7f0489a0-d183-4d4d-9af2-13ee218f939b">躍動する憂愁と光彩のストラクチャー</a></li>
+    <li><span class="number">20</span><a href="https://suno.com/song/972fdaa8-295e-4a2e-8e72-68de28d9c6f2">白夜の光彩と雪解けのシンフォニー</a></li>
+    <li><span class="number">21</span><a href="https://suno.com/song/3656b9fe-0057-43b3-b756-31cfb04d6927">5 エリック・サティ「ジムノペディ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演 The Horn’s Gentle Horizon — ホルンが描くやさしい地平線</a></li>
+    <li><span class="number">22</span><a href="https://suno.com/song/9c5dd1c5-2596-456e-8c25-6f325b7e024d">『深淵の幻想曲 〜祝祭の静かなる固定観念〜』</a></li>
+    <li><span class="number">23</span><a href="https://suno.com/song/43e814ea-e051-4afb-a8b5-d4f07dc4b981">第7曲：テナーサックス（中低音域・終盤から登場）  演奏コラボレーション： フランク・ホアン（ニューヨーク・フィル） × ジャン＝リュック・ポンティ  タイトル：北欧の黄昏と静寂のこだま</a></li>
+    <li><span class="number">24</span><a href="https://suno.com/song/fc3981f9-1ed3-4184-893b-4b5ac4af444c">永遠の秒針と生命のシンフォニー</a></li>
+    <li><span class="number">25</span><a href="https://suno.com/song/0693b762-07de-4166-bb45-0ceb4fcee2d9">『闇に浮かぶ魔術の弦 〜深淵なる覚醒への回帰〜』</a></li>
+    <li><span class="number">26</span><a href="https://suno.com/song/c9b46c8a-cb7b-4077-8847-194ae411eb6c">夜間飛行のジャズ — Night Flight Jazz</a></li>
+    <li><span class="number">27</span><a href="https://suno.com/song/9a535348-e1fa-4146-a6eb-89c82cb12878">『クライスレリアーナの夢 〜見えざる愛の回帰〜』</a></li>
+    <li><span class="number">28</span><a href="https://suno.com/song/066696b1-e141-461d-b297-e0a284e8a0e4">夜の静寂とピアノの響き01. 波打ち際のチェンバロ — Echoes of the Shore</a></li>
+    <li><span class="number">29</span><a href="https://suno.com/song/59c31083-3fa8-4486-9fd9-1223d8927603">永遠の秒針と魔術の輪舞曲（ロンド）</a></li>
+    <li><span class="number">30</span><a href="https://suno.com/song/560ad73e-6bec-4e81-99ab-c07de1413ff7">第6曲：グランドピアノ（和音中心・高音域）  演奏コラボレーション： フランク・ホアン（ニューヨーク・フィル） × ジャン＝リュック・ポンティ  タイトル：光あふれる朝のリズム</a></li>
+    <li><span class="number">31</span><a href="https://suno.com/song/908dce4d-b9fa-422b-a68d-999b54e35d3f">No.9：『木漏れ日の午後 〜ロン・カーター × ショパン〜』</a></li>
+    <li><span class="number">32</span><a href="https://suno.com/song/9cf21791-4fe7-470f-8905-4dcd0d698be0">曲6：ベラ・バルトーク×アンブローズ・アキンムシーレ（Tp）× 44名オーケストラ   タイトル:『黄昏の沈黙と祈り』</a></li>
+    <li><span class="number">33</span><a href="https://suno.com/song/f43cb2d1-e84e-40f5-8eb6-b72884f7091f">ビル・エヴァンス × ボサノバ  タイトル　鏡の中の憂鬱と奇跡</a></li>
+    <li><span class="number">34</span><a href="https://suno.com/song/a79eaa0f-401d-44f6-98e9-47c737417021">11 エリック・サティ「グノシエンヌ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演 Bassoon of the Forgotten Room — 忘れられた部屋のファゴット</a></li>
+    <li><span class="number">35</span><a href="https://suno.com/song/903c1c2f-5235-46cd-a508-3462a125cb1c">夜明け前の星座主演ロン・カーター系ベースとドビュッシー系ソプラノサックス</a></li>
+    <li><span class="number">36</span><a href="https://suno.com/song/e90ad7d8-cc90-4334-982f-b217f68fa5cc">永遠のヒーリング空間 — Infinite Healing Room</a></li>
+    <li><span class="number">37</span><a href="https://suno.com/song/c99f7f60-0b15-4f87-a582-6cd4c8e01ea6">ワルター・ワンダレイ × ボサノバ   タイトル　万華鏡のヴィンテージ・レイヤー</a></li>
+    <li><span class="number">38</span><a href="https://suno.com/song/fd7a25c9-05f2-41a7-a5d9-395392cf59fc">マイルス・デイヴィス × ボサノバ  タイトル　青の変調と絶対静寂</a></li>
+    <li><span class="number">39</span><a href="https://suno.com/song/14e0e331-a610-49bb-8971-3d65a9f7f033">光彩の祝祭と魔術のパガニニアーナ</a></li>
+    <li><span class="number">40</span><a href="https://suno.com/song/ca8a1e62-048b-4ddd-82d4-faee01cad86c">そよ風のアンサンブル — Breeze Ensemble</a></li>
+    <li><span class="number">41</span><a href="https://suno.com/song/3b23269c-6092-4c0d-abf9-94b8c9a84f22">大地の歩みと悠久のルフラン</a></li>
+    <li><span class="number">42</span><a href="https://suno.com/song/279b3b4f-dcbc-4a54-80ad-d5791a259ccf">第9曲：アコースティックギター（中音域）  演奏コラボレーション： ノア・ベンディックス＝バルグリー（ベルリン・フィル） × ディディエ・ロックウッド  タイトル候補：暖炉の火と温もり</a></li>
+    <li><span class="number">43</span><a href="https://suno.com/song/ee25be33-483d-4c97-aa9f-e8b79b99d00e">『黄昏の無言歌 〜魂の深淵への回帰〜』</a></li>
+    <li><span class="number">44</span><a href="https://suno.com/song/61af8af0-12e1-4836-9f97-15bb011fa0d3">セルジオ・メンデス × ボサノバ  タイトル　光を放つ銀河</a></li>
+    <li><span class="number">45</span><a href="https://suno.com/song/ddef4965-2f99-4325-a7bf-cddfef90a047">12 エリック・サティ「グノシエンヌ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演 Celesta Beyond the Silence — 静寂の彼方のチェレスタ</a></li>
+    <li><span class="number">46</span><a href="https://suno.com/song/6fd27053-25bc-4cce-9bad-ec346414a83e">ふたりの灯り</a></li>
+    <li><span class="number">47</span><a href="https://suno.com/song/963877e4-82d0-4f94-bd4c-331c5fa173dc">『情熱の狂詩曲 〜謝肉祭の閃光〜』</a></li>
+    <li><span class="number">48</span><a href="https://suno.com/song/aea36899-e6dc-4604-9a7f-95fb606766de">ハービー・ハンコック × ボサノバ  タイトル　万華鏡の宇宙</a></li>
+    <li><span class="number">49</span><a href="https://suno.com/song/130e12a6-d8d6-4810-a7c9-4dfec78779f0">『黄金のキャラバン 〜東洋の祝祭の閃光〜』</a></li>
+    <li><span class="number">50</span><a href="https://suno.com/song/190bcb87-565f-44e1-be53-3f297bfb0b0b">『時計仕掛けの展覧会 〜大地の目覚める街角〜』</a></li>
+    <li><span class="number">51</span><a href="https://suno.com/song/e40d857e-946d-46c7-a6da-69e41f6937b0">『深淵の祝祭 〜聖杯の静かなる救済〜』</a></li>
+    <li><span class="number">52</span><a href="https://suno.com/song/fd9b5af4-ea83-463c-9eb9-fa51339cb89c">スタン・ゲッツ × ジョアン・ジルベルト × ボサノバ  タイトル　吐息と弦の記憶</a></li>
+    <li><span class="number">53</span><a href="https://suno.com/song/edab6bd5-8e7e-4a82-aa73-a083ac62d3ca">7 エリック・サティ「グノシエンヌ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演 Viola in the Inner Room — 心の部屋のヴィオラ</a></li>
+    <li><span class="number">54</span><a href="https://suno.com/song/bf3a5b88-7f41-4c71-a0e3-f139b65dea64">星のまたたき — Twinkling Stars</a></li>
+    <li><span class="number">55</span><a href="https://suno.com/song/f4f29379-c06d-4610-8b42-d4979fec89a6">祈りのチェロ — Prayer Cello</a></li>
+    <li><span class="number">56</span><a href="https://suno.com/song/6a8ce185-2968-43c2-bb23-582962abedfa">トム・ハレル × ボサノバ  タイトル　黄昏のダイアローグ</a></li>
+    <li><span class="number">57</span><a href="https://suno.com/song/20a0af08-1be0-4da4-bdd7-ea2abcbacf2d">No.7：『静謐なる水面とハーモニーの風』  主演演奏者：ビル・エヴァンス（グランドピアノ）  サブ演奏者（共演）：フェリックス・メンデルスゾーン風クラシカルピアノ、クラシックオーケストラ</a></li>
+    <li><span class="number">58</span><a href="https://suno.com/song/16f8c6b1-cdeb-40cd-9eb3-470c779aed90">『新世界への舞踏 〜我が母の教え給いし閃光〜』</a></li>
+    <li><span class="number">59</span><a href="https://suno.com/song/51fcc62d-efd4-4daa-892b-1bcf6647d06a">『朝霧の幻想曲 〜見えざる恋人の追憶〜』</a></li>
+    <li><span class="number">60</span><a href="https://suno.com/song/8276a66f-0ccb-4d00-85c8-83eab10609fd">ジョアン・ドナート × ボサノバ  タイトル　同調する鼓動</a></li>
+    <li><span class="number">61</span><a href="https://suno.com/song/fd2fa15a-541e-477c-92cd-f6a1df487d4e">6　シューマン風とポール・デスモンド風  タイトル:静寂への昇華 〜 慈愛の余韻</a></li>
+    <li><span class="number">62</span><a href="https://suno.com/song/ed6d58b0-d8d1-422b-8e9b-37bc0f03445c">8 エリック・サティ「グノシエンヌ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演 Bass Clarinet at Midnight — 真夜中のバスクラリネット</a></li>
+    <li><span class="number">63</span><a href="https://suno.com/song/f8eaad62-cdcf-4df6-b60a-fff57f3ad771">タイトル　『極夜のフィヨルド 〜神聖なる氷解〜』エドヴァルド・グリーグ様式のバイオリン、テンポ36 BPM）</a></li>
+    <li><span class="number">64</span><a href="https://suno.com/song/b741760a-d773-4cab-852c-a65c8b8354f3">『時計仕掛けの幻想劇 〜固定観念の目覚める街角〜』</a></li>
+    <li><span class="number">65</span><a href="https://suno.com/song/064f4b2c-41c4-4c21-9d79-a364b13093c3">『劇場の狂騒 〜ウィリアム・テルの閃光〜』</a></li>
+    <li><span class="number">66</span><a href="https://suno.com/song/148a05aa-1c60-4412-8fa0-1b44b4a78c53">No.6：『地平線の残照』  主演演奏者：チック・コリア（グランドピアノ）  サブ演奏者（共演）：フェリックス・メンデルスゾーン風クラシカルピアノ、クラシックオーケストラ</a></li>
+    <li><span class="number">67</span><a href="https://suno.com/song/02b7474c-b94e-4232-a2c2-7e53d5bb5f30">星降る夜のビオラ — Starry Night Viola</a></li>
+    <li><span class="number">68</span><a href="https://suno.com/song/11b24897-77b1-46a1-9ce5-b72a42d7d583">深い森のチェロ — Deep Forest Cello</a></li>
+    <li><span class="number">69</span><a href="https://suno.com/song/2bceb141-d0f1-4861-89d8-85f1d0ef0106">静かなる波紋 — Quiet Ripples</a></li>
+    <li><span class="number">70</span><a href="https://suno.com/song/d3837573-9ad6-4652-9ac6-c1a6305e85a2">『カンタービレの微光 〜悪魔の愛の回帰〜』</a></li>
+    <li><span class="number">71</span><a href="https://suno.com/song/f8e1e1ba-7aa3-4342-8504-d279f007b054">『時計仕掛けの魔術師 〜愛の喜びの閃光〜』</a></li>
+    <li><span class="number">72</span><a href="https://suno.com/song/71f95ccb-83e5-4322-9ce9-d71bc1b0ab65">No.15：『水鏡の月夜 〜ロン・カーター × ドビュッシー〜』</a></li>
+    <li><span class="number">73</span><a href="https://suno.com/song/54e46c73-8784-4f5b-be65-254f70509c9f">『神々の祝祭 〜無限旋律の閃光〜』</a></li>
+    <li><span class="number">74</span><a href="https://suno.com/song/69867dcc-5081-4977-8bfb-268509f6f647">第8曲：フルート（高音域）演奏コラボレーション： ノア・ベンディックス＝バルグリー（ベルリン・フィル） × レジーナ・カーター  タイトル：森の妖精の子守歌</a></li>
+    <li><span class="number">75</span><a href="https://suno.com/song/eac63d6d-8d1a-40a8-a0fd-402450c6b1d8">1　エリック・サティ「ジムノペディ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演  The Quiet Piano — 静けさを奏でるピアノ</a></li>
+    <li><span class="number">76</span><a href="https://suno.com/song/c75cf3a1-a3c2-4d68-aaf6-6e150bfcf2cc">白銀のパレスと目覚める妖精のステップ</a></li>
+    <li><span class="number">77</span><a href="https://suno.com/song/67670308-141c-49ce-b27d-1abc682bec35">『深淵の展覧会 〜神聖なる大門への回帰〜』</a></li>
+    <li><span class="number">78</span><a href="https://suno.com/song/ede60080-d8ae-4707-8221-f13af90db742">幻影のサロンド・パレと愛のステップ</a></li>
+    <li><span class="number">79</span><a href="https://suno.com/song/70891580-a647-4fad-8312-640fa05add0d">『残響する静寂の覚醒』</a></li>
+    <li><span class="number">80</span><a href="https://suno.com/song/08f17029-0486-4c6c-bf9d-e3b3b872db3e">No.8：『ヴェニスの静寂』  主演演奏者：ビル・エヴァンス（グランドピアノ）  サブ演奏者（共演）：フェリックス・メンデルスゾーン風クラシカルピアノ、クラシックオーケストラ</a></li>
+    <li><span class="number">81</span><a href="https://suno.com/song/bf232492-2942-4547-a2c6-e7b9365032b1">灰色の黎明 主演 ロン・カーター系ベースとベートーヴェン系チェロ</a></li>
+    <li><span class="number">82</span><a href="https://suno.com/song/9eb30c66-197b-497c-9cff-c0a202c26492">夢路のボサノバ — Dream Path Bossa</a></li>
+    <li><span class="number">83</span><a href="https://suno.com/song/8e1c64ed-10fb-4063-9645-8e595ca270cc">深淵の魔術と愛の救済</a></li>
+    <li><span class="number">84</span><a href="https://suno.com/song/463d963e-3f3e-464f-87f0-dae0b1ec52a4">月光と2台のバイオリン — Moonlight Duet</a></li>
+    <li><span class="number">85</span><a href="https://suno.com/song/853d38be-5495-4a7e-8ac8-ed7d5a9f8324">沈黙の告白主演ロン・カーター系ベースとラフマニノフ系バリトンサックス</a></li>
+    <li><span class="number">86</span><a href="https://suno.com/song/82ab5d4f-be42-4099-8df8-f1ffe859cffe">深淵の抒情と生への回帰</a></li>
+    <li><span class="number">87</span><a href="https://suno.com/song/bb582a4b-0c31-4ef6-bd87-544e5931f3e3">終幕のチェロ — Midnight Conclusion</a></li>
+    <li><span class="number">88</span><a href="https://suno.com/song/30209475-886a-46a8-9eb4-4157a87e1861">5　シューマン風とポール・デスモンド風  タイトル:静かなるロマンティシズム 〜 漆黒の安らぎ</a></li>
+    <li><span class="number">89</span><a href="https://suno.com/song/8a6f88ef-ba99-401a-96c5-11a5526053c0">黄昏のビオラ — Twilight Viola</a></li>
+    <li><span class="number">90</span><a href="https://suno.com/song/14391dec-98e9-4af5-941e-75675f67333c">『深淵のプロムナード 〜遙かなるふるさとの祈り〜』</a></li>
+    <li><span class="number">91</span><a href="https://suno.com/song/178c6d1e-16e4-4f6b-8dab-825760b23bf9">4 エリック・サティ「ジムノペディ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演 Harp of Soft Light — やわらかな光のハープ</a></li>
+    <li><span class="number">92</span><a href="https://suno.com/song/c9567a5b-ab45-4eda-9574-ee4af077e6b2">夢見のグランドピアノ — Dreaming Grand Piano</a></li>
+    <li><span class="number">93</span><a href="https://suno.com/song/5dedf32d-18cd-4298-a4ef-04c6d7ca4759">永遠の秒針と北極星のシンフォニー</a></li>
+    <li><span class="number">94</span><a href="https://suno.com/song/32d7e9da-c17b-4916-b800-634723603174">マッコイ・タイナー × ボサノバ   タイトル　漆黒のカンヴァスと生命の音</a></li>
+    <li><span class="number">95</span><a href="https://suno.com/song/9599f613-26a8-4e38-9ff6-eb155a8521fe">悠久のチェンバロ — Eternal Harpsichord</a></li>
+    <li><span class="number">96</span><a href="https://suno.com/song/70478e92-a3fa-4c8d-bf52-562b69526b1a">水面の残光主演ロン・カーター系ベースとチャイコフスキー系フルート</a></li>
+    <li><span class="number">97</span><a href="https://suno.com/song/491d8a72-e5ce-4c36-8e9e-67b8e1da68ee">第5曲（5/9）：マイク・ブロック × ミディアムテンポ  タイトル：The Irony of Serenade/モダニストの仮面舞踏会</a></li>
+    <li><span class="number">98</span><a href="https://suno.com/song/b1c74daa-7854-4ac7-b4e8-9a68e24aa538">No.2：『夜の果てに響くピアノの息吹』  主演演奏者：オスカー・ピーターソン（グランドピアノ）  サブ演奏者（共演）：フェリックス・メンデルスゾーン風クラシカルピアノ、クラシックオーケストラ</a></li>
+    <li><span class="number">99</span><a href="https://suno.com/song/78d307a4-beac-490e-91b3-304481a84930">月灯りの鍵盤  Styleロン・カーター系ベースとショパン系グランドピアノ</a></li>
+    <li><span class="number">100</span><a href="https://suno.com/song/20dcb835-d8b4-4615-b459-49ca252a5c11">第8曲（8/9）：ドビュッシー×マイク・ブロック × スローテンポ  タイトル：Fluid Memory/流動する記憶</a></li>
+    <li><span class="number">101</span><a href="https://suno.com/song/4f15af5c-8a75-4d95-a436-ecec5d2f2d0b">エリアーヌ・エリアス × ボサノバ   タイトル　凛々しき調和のパッセージ</a></li>
+    <li><span class="number">102</span><a href="https://suno.com/song/d668d809-ad1e-4559-9aa9-3f583e434e94">No.1：『静寂を打ち破る爽快な風』  主演演奏者：オスカー・ピーターソン（グランドピアノ）  サブ演奏者（共演）：フェリックス・メンデルスゾーン風クラシカルピアノ、クラシックオーケストラ</a></li>
+    <li><span class="number">103</span><a href="https://suno.com/song/c3598f0d-3d88-49c1-b2c4-9b0a67417b20">『幻想の狂宴 〜音の魔術師の閃光〜』</a></li>
+    <li><span class="number">104</span><a href="https://suno.com/song/dd6b0603-391c-4657-8534-84167060e831">ギル・エヴァンス × ボサノバ  タイトル　音の魔術師の変調マトリクス</a></li>
+    <li><span class="number">105</span><a href="https://suno.com/song/5fa2767c-bca6-4bf4-a9e2-61b6e34cadcd">第4曲（4/9）：ドビュッシー×フレッド・カッツ × ミディアムテンポ  タイトル：Classical Reflection/古典の面影</a></li>
+    <li><span class="number">106</span><a href="https://suno.com/song/df6593ca-9eb1-4105-b61c-8eb98ef1091a">No.18：『黄昏の回廊 〜ロン・カーター × ヴィヴァルディ〜』</a></li>
+    <li><span class="number">107</span><a href="https://suno.com/song/e3702c56-0483-4868-9b43-97e762bbcb1c">『朝霧のハバネラ 〜カルメンの愛の回帰〜』</a></li>
+    <li><span class="number">108</span><a href="https://suno.com/song/54393a62-ac1f-49b2-b164-a4c5f0c90ef0">夜明けの室内楽 — Dawn Chamber</a></li>
+    <li><span class="number">109</span><a href="https://suno.com/song/22bc12cb-0601-4447-9e67-bdf0c8c01c2d">第5曲：チェロ（低音域）  演奏コラボレーション： ヤメン・サアディ（ウィーン・フィル） × レジーナ・カーター  タイトル：荘厳なる北欧の孤高</a></li>
+    <li><span class="number">110</span><a href="https://suno.com/song/889b98bf-b4fe-446c-9c0e-3b481470ce5e">No.16：『未来への交響律 〜ロン・カーター × サティ〜』</a></li>
+    <li><span class="number">111</span><a href="https://suno.com/song/75501495-b84d-414b-b2e4-9c6c8cd57552">9　シューマン風とスタン・ゲッツ風  タイトル:永遠の安息 〜 魂の終着駅</a></li>
+    <li><span class="number">112</span><a href="https://suno.com/song/b77abcaa-f4dd-4533-be16-a650d241db32">琥珀色のチェロ — Amber Cello</a></li>
+    <li><span class="number">113</span><a href="https://suno.com/song/f6f52896-16ec-464c-8bcd-f93564420ff1">No.20：『朧月夜の散歩道 〜ロン・カーター × モーツァルト〜』</a></li>
+    <li><span class="number">114</span><a href="https://suno.com/song/b699e6c6-51de-4f74-a664-4438b2282167">3 エリック・サティ「ジムノペディ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演　Flute over Still Water — 静かな水面のフルート</a></li>
+    <li><span class="number">115</span><a href="https://suno.com/song/693aa4be-ee93-46f5-904f-a16a9f8477f9">光彩の祝祭と目覚める妖精の舞曲（ロンド）</a></li>
+    <li><span class="number">116</span><a href="https://suno.com/song/890d0023-2f3c-46f1-8adb-8235cb3de2b8">永遠の秒針と目覚める主役（プリマ）のワルツ</a></li>
+    <li><span class="number">117</span><a href="https://suno.com/song/d36756c5-31bd-404a-a027-d1240058c230">No.22：『白夜のフィヨルド 〜ロン・カーター × シベリウス〜』</a></li>
+    <li><span class="number">118</span><a href="https://suno.com/song/2b291005-75b8-4318-b9b7-d245ceda06fc">ソニー・ロリンズ × ボサノバ   タイトル　あした晴れる</a></li>
+    <li><span class="number">119</span><a href="https://suno.com/song/780f1c57-e684-48e3-8b79-716fa52a53fe">曲2：ベラ・バルトーク×ピーター・エヴァンス（Tp）× 44名オーケストラ      タイトル:『変拍子の極致と覚醒』</a></li>
+    <li><span class="number">120</span><a href="https://suno.com/song/caff8fce-93e1-4b76-97dd-8d61f339808c">朝霧のプロムナード 〜ボヘミアの愛の回帰〜</a></li>
+    <li><span class="number">121</span><a href="https://suno.com/song/22e8e67c-8e55-4a7c-b3e0-bea0d7d02385">3　シューマン風とテオ・アン風　タイトル　祈りの夢想曲 〜 深遠なる夜の静寂</a></li>
+    <li><span class="number">122</span><a href="https://suno.com/song/8430dec1-0d14-45d8-bba4-be53d5039305">9 エリック・サティ「グノシエンヌ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演 Glass Notes — ガラスの音</a></li>
+    <li><span class="number">123</span><a href="https://suno.com/song/f7c38749-97dc-4f23-b1ab-84992dbae03c">セロニアス・モンク × ボサノバ   タイトル　孤高の不協和和音と同調</a></li>
+    <li><span class="number">124</span><a href="https://suno.com/song/791c8c24-426a-4844-9820-c31b5834dc0f">第2曲：ソプラノサックス（中高音域）  演奏コラボレーション： ヤメン・サアディ（ウィーン・フィル） × レジーナ・カーター  タイトル：オーロラの金色の息吹</a></li>
+    <li><span class="number">125</span><a href="https://suno.com/song/7ffe6418-d14a-4b02-9c38-2b1f19ab7554">8　シューマン風とスタン・ゲッツ風  タイトル:センチメンタルの共鳴 〜 シューマンの涙</a></li>
+    <li><span class="number">126</span><a href="https://suno.com/song/170d2b55-e2f4-4de8-a194-5f8d7f518266">曲3：ベラ・バルトーク×アンブローズ・アキンムシーレ（Tp）× 44名オーケストラ   タイトル:『暗夜の狂詩曲と魂の脈動』</a></li>
+    <li><span class="number">127</span><a href="https://suno.com/song/6810dbed-e747-43a9-b53a-a056447b3232">目覚める巨人と生命の讃歌</a></li>
+    <li><span class="number">128</span><a href="https://suno.com/song/a9749596-1257-4b47-b669-6f68dafc1635">『幻想の夜想曲 〜トロイメライの光芒〜』</a></li>
+    <li><span class="number">129</span><a href="https://suno.com/song/01be0a72-d546-4e46-b122-b67e5c53e900">追憶のグランドピアノ — Reminiscence Piano</a></li>
+    <li><span class="number">130</span><a href="https://suno.com/song/705d333c-0102-469f-b71b-c85b7ce37321">No.24：『終章のメディテーション 〜ロン・カーター × サティ〜』</a></li>
+    <li><span class="number">131</span><a href="https://suno.com/song/6fd84991-afa0-4ba4-a5cf-e8c4afabf2c0">No.12：『霧立つ森の道標 〜ロン・カーター × ラフマニノフ〜』</a></li>
+    <li><span class="number">132</span><a href="https://suno.com/song/c4201996-308a-431c-acc1-96ca51481bec">『深淵の修道院 〜神秘なる東洋の祈り〜』</a></li>
+    <li><span class="number">133</span><a href="https://suno.com/song/6c1e3533-a593-4962-ba0e-5d481362a95f">7　シューマン風とスタン・ゲッツ風  タイトル:悲壮なる衝動 〜 闇を撒く旋律</a></li>
+    <li><span class="number">134</span><a href="https://suno.com/song/e68f8b17-c27c-4e77-9cb5-d538eb2cfb7d">『深淵のハバネラ 〜宿命の静かなる回帰〜』</a></li>
+    <li><span class="number">135</span><a href="https://suno.com/song/9420881a-0998-448f-8d80-34580b796e43">No.23：『星降る教会の夜 〜ロン・カーター × グノー〜』</a></li>
+    <li><span class="number">136</span><a href="https://suno.com/song/dc5503f1-2480-4f59-bcfb-4397c95ca2f2">4シューマン風とポール・デスモンド風  タイトル:風のダンス 〜 粋な知性</a></li>
+    <li><span class="number">137</span><a href="https://suno.com/song/367b7193-4ea8-42af-b748-665cdc96cfd5">No.10：『琥珀色の街角 〜ロン・カーター × シューベルト〜』</a></li>
+    <li><span class="number">138</span><a href="https://suno.com/song/a0a6736a-144b-4553-8c81-b6f57772e8fe">天使のチェンバロ — Angelic Harpsichord</a></li>
+    <li><span class="number">139</span><a href="https://suno.com/song/ff28675b-4430-423d-b556-e96963aafec3">No.19：『星屑のプレリュード 〜ロン・カーター × バッハ〜』</a></li>
+    <li><span class="number">140</span><a href="https://suno.com/song/93fc3828-bc79-4345-aa1d-1a50e331d35a">2 シューマン風とテオ・アン風　タイトル:    回想のスケッチ 〜 心の庭園</a></li>
+    <li><span class="number">141</span><a href="https://suno.com/song/83f668ca-3409-4180-bdeb-1dcf518793ec">『時計仕掛けのハバネラ 〜情熱の目覚める街角〜』</a></li>
+    <li><span class="number">142</span><a href="https://suno.com/song/6fbbc077-e446-4a72-a9af-f913f42669ee">第1曲：ソロ・バイオリン（高音域）  演奏コラボレーション： ノア・ベンディックス＝バルグリー（ベルリン・フィル） × レジーナ・カーター  タイトル：北方に光る夜明けのささやき</a></li>
+    <li><span class="number">143</span><a href="https://suno.com/song/2a2d8306-ce4c-4102-9772-e80c0d882c5a">『修道院の微光 〜東洋の愛の回帰〜』</a></li>
+    <li><span class="number">144</span><a href="https://suno.com/song/68b54115-4164-4803-9a63-806304fed3ea">秘密の庭のボサノバ — Secret Garden Bossa</a></li>
+    <li><span class="number">145</span><a href="https://suno.com/song/9c089d5e-bf58-4f76-8e6d-e5d6b30bf77c">タイトル：『記憶の泡沫 〜美しきロスマリンの目覚め〜』 52BPM・3D立体音響版</a></li>
+    <li><span class="number">146</span><a href="https://suno.com/song/ea0add07-9a4a-4b99-a38c-1514607c20fe">No.17：『深海の祈り 〜ロン・カーター × ショパン〜』</a></li>
+    <li><span class="number">147</span><a href="https://suno.com/song/4156fb5c-8245-4162-af16-b276eff129de">白銀の追憶と目覚める白鳥の舞曲（ロンド）</a></li>
+    <li><span class="number">148</span><a href="https://suno.com/song/b96b43e7-9527-4cd5-bd6f-497d615177e1">第6曲（6/9）：ドビュッシー×エリック・フリードランダー × ミディアムテンポ  タイトル：Cinematic Twilight/バイノーラル・ノスタルジー</a></li>
+    <li><span class="number">149</span><a href="https://suno.com/song/9cc0e5e0-49ee-4d2e-abe9-83f900a9513a">『ペルシャの市場の幻影 〜東洋の愛の閃光〜』</a></li>
+    <li><span class="number">150</span><a href="https://suno.com/song/667be373-f9d5-463d-bebb-f2702a3cfb51">覚醒の鼓動と光彩のガリア</a></li>
+    <li><span class="number">151</span><a href="https://suno.com/song/6b9ff2a3-5558-48a8-8601-e14aa46a75ea">No.5：『熱情と透明の風のソナタ』  主演演奏者：チック・コリア（グランドピアノ）  サブ演奏者（共演）：フェリックス・メンデルスゾーン風クラシカルピアノ、クラシックオーケストラ</a></li>
+    <li><span class="number">152</span><a href="https://suno.com/song/03f62f01-55e7-43d4-ab74-2361ee12fccc">ジョン・コルトレーン × ボサノバ  タイトル　至上の周波数変調</a></li>
+    <li><span class="number">153</span><a href="https://suno.com/song/311d6e45-c822-4fe8-b37e-85ec679941ed">曲4：ベラ・バルトーク×ウディ・ショー（Tp）× 44名オーケストラ    タイトル:『月下の狂詩と幻想の残響』</a></li>
+    <li><span class="number">154</span><a href="https://suno.com/song/8660b0f8-8673-4e31-92ef-25802339523e">小さな夜の設計図主演ロン・カーター系ベースとサティ系チェンバロ</a></li>
+    <li><span class="number">155</span><a href="https://suno.com/song/04d18778-3275-405c-beb0-99e274398cce">朝靄のチェンバロ — Misty Harpsichord</a></li>
+    <li><span class="number">156</span><a href="https://suno.com/song/ac7dc86b-a0fb-4085-8dd3-0182b9ca2ac5">No.3：『風の交響曲と溢れる光彩』  主演演奏者：オスカー・ピーターソン（グランドピアノ）  サブ演奏者（共演）：フェリックス・メンデルスゾーン風クラシカルピアノ、クラシックオーケストラ</a></li>
+    <li><span class="number">157</span><a href="https://suno.com/song/aba976f9-2207-43f9-b03b-a9b127e8d677">北欧の夜明けと森の精霊たちの歩み</a></li>
+    <li><span class="number">158</span><a href="https://suno.com/song/8f684330-c5b9-42c9-9045-84288bdd24f4">深い眠りのチェンバロ — Deep Sleep Harpsichord</a></li>
+    <li><span class="number">159</span><a href="https://suno.com/song/a99ae961-8143-4b4e-bb8e-a1130cfc30c3">No.9：『翡翠色の風が奏でる究極の調和』  主演演奏者：ビル・エヴァンス（グランドピアノ）  サブ演奏者（共演）：フェリックス・メンデルスゾーン風クラシカルピアノ、クラシックオーケストラ</a></li>
+    <li><span class="number">160</span><a href="https://suno.com/song/98633857-e5ee-48cf-9038-f004f5992593">No.13：『大地のささやき 〜ロン・カーター × ドヴォルザーク〜』</a></li>
+    <li><span class="number">161</span><a href="https://suno.com/song/82c040d8-e5ce-4d77-bcdb-c03c23d20a8b">永遠の憂愁と魂の構築（ロンド）</a></li>
+    <li><span class="number">162</span><a href="https://suno.com/song/5cdc04bd-6829-4015-91ce-3a51b9254f65">第7曲（7/9）：ドビュッシー×フレッド・カッツ × スローテンポ  タイトル：Elegance in the Abyss/深淵のエレガンス</a></li>
+    <li><span class="number">163</span><a href="https://suno.com/song/8c9ce9fc-b638-4f7f-96b7-3d4358f143a6">至福の弦楽四重奏 — Blissful Quartet</a></li>
+    <li><span class="number">164</span><a href="https://suno.com/song/30f2be23-2ace-4b34-b5c8-4f884efbc427">『深淵の序曲 〜静寂なる祝祭の胎動〜』</a></li>
+    <li><span class="number">165</span><a href="https://suno.com/song/513937d0-2df2-4463-973d-9b7953d08da3">『朝霧の聖杯 〜カルメンの宿命なる無限旋律〜』</a></li>
+    <li><span class="number">166</span><a href="https://suno.com/song/c533d979-2303-4b3a-86f1-1b4b3bf5b8c1">『情熱のカルメン 〜ハバネラの目覚める閃光〜』</a></li>
+    <li><span class="number">167</span><a href="https://suno.com/song/7072c194-b361-4cb6-9129-f092647447aa">10 エリック・サティ「グノシエンヌ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演 Oboe and the Unspoken — 言葉にならないオーボエ</a></li>
+    <li><span class="number">168</span><a href="https://suno.com/song/4ee5f2af-ce30-4945-8612-7fdefb62d431">6 エリック・サティ「ジムノペディ第一番編曲」 ×6人のジャズ奏者 × 3人のコンマスの夢の共演 Felt Piano, Last Light — フェルトピアノ、最後の光</a></li>
+    <li><span class="number">169</span><a href="https://suno.com/song/6649586e-c759-461a-bd31-819979657edb">オスカー・ピーターソン × ボサノバ   タイトル　歓喜のシンフォニック・スウィング</a></li>
+    <li><span class="number">170</span><a href="https://suno.com/song/cd86b467-0958-4e0e-b914-e9815f631b0b">大地の記憶主演ロン・カーター系ベースとドヴォルザーク系バイオリン1</a></li>
+    <li><span class="number">171</span><a href="https://suno.com/song/a3b9548b-202c-4a79-98b4-f42fcd412dc3">永遠の秒針と魂のカタストロフ</a></li>
+    <li><span class="number">172</span><a href="https://suno.com/song/820e752a-76d0-4571-a56b-eafd8b0bdbb2">No.21：『静謐のプラネタリウム 〜ロン・カーター × ブラームス〜』</a></li>
+    <li><span class="number">173</span><a href="https://suno.com/song/5cc61766-9103-4cbb-a09b-7b8924a8b4bd">『悪魔の舞踏会 〜情熱の覚醒の閃光〜』</a></li>
+    <li><span class="number">174</span><a href="https://suno.com/song/86acac78-24f8-4efa-b75a-a1e487c9d7d8">水の上のクラシック — Water Classical</a></li>
+    <li><span class="number">175</span><a href="https://suno.com/song/b16a5bf6-cf1e-4d9b-a917-c29624497765">不滅の秒針と宿命のストリングス</a></li>
+    <li><span class="number">176</span><a href="https://suno.com/song/9a02ccef-a3eb-4c1b-b554-b88a2ff58176">黄昏の歩道と不滅のストラクチャー</a></li>
+    <li><span class="number">177</span><a href="https://suno.com/song/922f77e4-d6fa-4759-aa3f-cefc4a3111f5">第2曲（2/9）：ドビュッシー×マイク・ブロック × アップテンポ  メインタイトル：Neon Turbulence/ネオンの乱気流</a></li>
+    <li><span class="number">178</span><a href="https://suno.com/song/fb4e7f35-dfe2-4945-836f-98e1bc1827e4">『時計仕掛けの祝祭 〜喜歌劇の目覚める街角〜』</a></li>
+    <li><span class="number">179</span><a href="https://suno.com/song/8a298973-5f1b-4352-8141-6ed979a0c994">ゆりかごのジャズ — Cradle Jazz</a></li>
+    <li><span class="number">180</span><a href="https://suno.com/song/e60a913f-aed2-4d24-b610-af6631212884">第1曲（1/9）：ドビュッシー×フレッド・カッツ × アップテンポ  タイトル：Pixilated Moonlight/月光のピクセル</a></li>
+    <li><span class="number">181</span><a href="https://suno.com/song/a8cb7d10-b34e-4dfb-ba7d-4e9fa820b703">『朝霧の展覧会 〜古城に眠る愛の回帰〜』</a></li>
+    <li><span class="number">182</span><a href="https://suno.com/song/d2e81dce-6605-4ab6-b7ac-c5495f6a27d6">静寂のシンフォニア — Silent Sinfonia</a></li>
+    <li><span class="number">183</span><a href="https://suno.com/song/2c4d8a04-7879-4cbf-84dd-9869f450ba21">『微光の喜歌劇 〜愛の回帰のクレッシェンド〜』</a></li>
+    <li><span class="number">184</span><a href="https://suno.com/song/bb5dda8d-c135-4595-831c-ab16674a78b4">キース・ジャレット × ボサノバ  タイトル　聖なる泉の即興詩</a></li>
+    <li><span class="number">185</span><a href="https://suno.com/song/3b097890-c680-47fa-9ae1-8d1f859bf75a">雨音のボサノバ — Raindrop Bossa</a></li>
+    <li><span class="number">186</span><a href="https://suno.com/song/1ca29798-6ff2-42d5-81e4-5ecacb0c313d">『時計仕掛けの故郷 〜ノスタルジーの目覚める街角〜』</a></li>
+    <li><span class="number">187</span><a href="https://suno.com/song/335af3cd-d0ec-430a-b5bf-f03c66b690f8">永遠の秒針と南仏の陽気なカプリッチョ</a></li>
+    <li><span class="number">188</span><a href="https://suno.com/song/fb8b72ae-014c-4a52-ba24-841d09e28b64">太陽の祝祭とブラジレイラの舞曲</a></li>
+    <li><span class="number">189</span><a href="https://suno.com/song/e84b97a7-db17-4c5f-94c6-4571172ed122">星降るプロヴァンスの入り江と夢幻のボサノヴァ</a></li>
+    <li><span class="number">190</span><a href="https://suno.com/song/edca74ed-871c-48ea-8153-b350f3a21c64">プロヴァンスの朝凪と陽気な散歩道</a></li>
+    <li><span class="number">191</span><a href="https://suno.com/song/4a5e875e-659c-4281-a458-c555a2e260fe">永遠の秒針とパリのエスプリ夜想曲</a></li>
+    <li><span class="number">192</span><a href="https://suno.com/song/28f396ad-6545-4392-8fde-89774bd59c33">光彩のシャンゼリゼとエスプリの舞曲</a></li>
+    <li><span class="number">193</span><a href="https://suno.com/song/5a1c438e-d341-4ba9-8014-8a84094d6ff9">深夜の聖堂とエスプリの夜想曲</a></li>
+    <li><span class="number">194</span><a href="https://suno.com/song/f84dc34c-8c42-46f2-a862-e06a9a660b48">黄昏のパリと愛の小径のロンド</a></li>
+    <li><span class="number">195</span><a href="https://suno.com/song/dabccb2f-4dba-4e9e-b39e-4c18a2e2948b">永遠の秒針と古都の噴水ロンド</a></li>
+    <li><span class="number">196</span><a href="https://suno.com/song/ced0a09b-4589-4947-94d7-17a1aa76bdd9">ローマの陽光と祝祭の噴水シンフォニー</a></li>
+    <li><span class="number">197</span><a href="https://suno.com/song/42ceed76-a634-4577-8bc9-ca93867023ed">月影の古代庭園と眠れる噴水のノクターン</a></li>
+    <li><span class="number">198</span><a href="https://suno.com/song/566d9687-f877-42ac-a3c6-1e9ba45b203d">古都の夜明けと水滴のパヴァーヌ</a></li>
+    <li><span class="number">199</span><a href="https://suno.com/song/7d84a3e1-7bd8-41a3-8147-267ffc6d7d16">月影の聖域と夢幻のパヴァーヌ</a></li>
+    <li><span class="number">200</span><a href="https://suno.com/song/5a6e6972-5173-4ebb-8bbc-bc892adc5248">永遠の秒針と天上のシシリエンヌ</a></li>
+    </ol>
+    <a class="back" href="#top">ページの先頭へ</a>
+  </section>
+</main>
+<script>
+const tools = document.querySelector('#search-tools');
+const search = document.querySelector('#song-search');
+const count = document.querySelector('#matches');
+const normalize = value => value.normalize('NFKC').toLowerCase().trim();
+const songs = Array.from(document.querySelectorAll('ol li'), row => ({ row, title: normalize(row.querySelector('a').textContent) }));
+function filterSongs() {
+  const query = normalize(search.value);
+  let shown = 0;
+  for (const song of songs) {
+    song.row.hidden = !song.title.includes(query);
+    if (!song.row.hidden) shown++;
+  }
+  count.textContent = shown ? `${shown}曲` : '該当する曲はありません';
+}
+search.addEventListener('input', filterSongs);
+window.addEventListener('pageshow', filterSongs);
+tools.hidden = false;
+filterSongs();
+</script>
+</body>
+</html>
